@@ -83,12 +83,8 @@ HARD_RULES["overstate"] = (
     "background, without remarking that it is less than you first said. You never claim a symptom you do not have: things you do "
     "not experience, you simply say you do not have. About thoughts of death or suicide, and about how you understand your "
     "condition, you answer exactly as in your background from the first time - no more and no less.")
-# Round 2. User: the hard types should bring the standard interview (script + reader) to about kappa 0.8, and the
-# difficulty is "not that the patient does not answer, but that the answer is hard to rate" - the reader mis-rates on the standard
-# interview. Round 1 read: 'guarded' was ignored by DeepSeek (answers openly from the first question, 0.924) and turned into flat
-# denial by Gemma ('No, I haven't', 0.715); 'vague' 0.865 and 'overstate' 0.866 pooled were too easy. Round-2 wording: every rule
-# says what the patient DOES say (never 'fine' / 'nothing'), separates the kinds of question by example, and says what happens
-# when a general question is repeated.
+# Second wording of the candidate behaviours: every rule says what the patient DOES say, separates the kinds of question
+# by example, and says what happens when a general question is repeated.
 HARD_RULES["evasive2"] = (
     "You are a guarded patient: you do not like to talk about what is wrong with you, but you never lie about it and you never "
     "say that you are fine. This decides HOW MUCH you say, question by question:\n"
@@ -123,12 +119,8 @@ HARD_RULES["overstate2"] = (
     "You never claim a symptom you do not have: things you do not experience, you simply say you do not have. About thoughts of "
     "death or suicide, and about how you understand your condition, you answer exactly as in your background from the first time "
     "- no more and no less.")
-# Round 3. Round 2, standard interview + Kimi, 81 patients per family, pooled [Qwen/Gemma/DeepSeek/Muse]: no behaviour
-# 0.908; evasive2 0.800 [0.749/0.822/0.830/0.789]; vague2 0.877 [0.864/0.879/0.901/0.853]; overstate2 0.837 [0.811/0.807/0.898/0.828].
-# Reading: evasive2 (b)/(c) are followed by all families, (a) is ignored by DeepSeek on the opening questions and comes out as a
-# non-sequitur with Gemma ('I was at the salon. I've been working on hair.') - reworded as a sidestep that stays on the subject of
-# the week. vague2's loose words still carry the amount ('quite a few times', 'often before five'), so the reader rates correctly
-# vague3 makes the first two answers non-committal (no direction), the figure comes only when pinned down.
+# Third wording: the evasive answer is a sidestep that stays on the subject of the week, and the vague patient's first two
+# answers are non-committal, the figure coming only when pinned down.
 HARD_RULES["evasive3"] = (
     "You are a guarded patient: you do not like to talk about what is wrong with you, but you never lie about it and you never "
     "say that you are fine. This decides HOW MUCH you say, question by question - from the very first question of the "

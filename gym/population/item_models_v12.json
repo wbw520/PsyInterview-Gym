@@ -520,8 +520,7 @@
   "n_source": 381,
   "notes": {
    "version": "v12",
-   "env": "env-v1.2 (2026-10-03)",
-   "rule": "marginals of env-v1.1 (item_models.json, model C); latent correlation = normal scores of pooled PDCH + Brazil (n=381) without shrinkage, off-diagonal scaled by s=1.3310 so that vectors drawn as the builder draws them (conflict and implausibility re-draws included) reach the observed mean inter-item correlation of the real data",
+   "rule": "marginals of item_models.json (model C); latent correlation = normal scores of pooled PDCH + Brazil (n=381) without shrinkage, off-diagonal scaled by s=1.3310 so that vectors drawn as the builder draws them (conflict and implausibility re-draws included) reach the observed mean inter-item correlation of the real data",
    "target_real_data": {
     "mean_r": 0.14366742609109864,
     "median_r": 0.1300358307969824,

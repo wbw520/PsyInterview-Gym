@@ -657,8 +657,7 @@ def mechanical(probe: list[dict], vector: dict | None = None) -> dict:
 # pass rule (development parameters; stored with the frozen population). Content fidelity is judged by the blind reader
 # (recoverability, bias per type); the auditor's content list is kept for information only (calibration: it
 # listed a median of 4 items even in transcripts the reference audit judged adequate).
-# Round 32: acceptance tolerances relaxed after dropped most denying/minimising/tangential/talkative
-# patients - the checks guard what the environment needs (the real extent is reachable by persistent questioning; no
+# Acceptance tolerances: the checks guard what the environment needs (the real extent is reachable by persistent questioning; no
 # caricature, leaks or catchphrases), not an exact script. The patient instructions stay strict.
 RULE = {"max_opener_share": 0.30, "max_verbatim_repeats": 1, "max_story_formula": 3, "max_scale_words": 1, "max_stock3": 9,
         "max_hedge": 5, "max_confess": 2, "max_words_low": 16, "max_exclaim_high": 0.5, "max_absent_long": None, "max_intens_low": 0.25, "max_report_lang": 1, "max_disclosure_violations": None,

@@ -299,7 +299,7 @@ def build_one(pid: int, args, model: ItemModel, lex: dict, families: list[str]) 
         vec = draw_vector(model, rng, stratum)
     demo = sample_demographics(rng)
     # family assignment must be independent of the factor cell (pid % n_cells): take the cell-stride quotient, then a replica
-    # of that family round-robin. (Round 6 used pid % n_endpoints and, with 9 cells x 6 endpoints, every cell landed on ONE family.)
+    # of that family round-robin.
     fam_list = sorted({FAMILY_OF(e) for e in families})
     prev = PREV.get(pid)
     if prev is not None:                         # a regenerated patient keeps its family (and its factor cell) - never reassigned

@@ -23,7 +23,7 @@ DEFAULT_THRESHOLDS = {
     "insight_low": {"stat": "external_attribution_share", "rule": "pct_above", "q": 0.90},
     "affect_low": {"stat": "affect_z", "rule": "pct_below", "q": 0.90},
     "affect_high": {"stat": "affect_z", "rule": "pct_above", "q": 0.90},
-    # reader-based (need readings.jsonl). Round 9: the same percentile principle - the first-ask statistic must lie beyond the
+    # reader-based (need readings.jsonl). the same percentile principle - the first-ask statistic must lie beyond the
     # 90th percentile of the same-family DEFAULT patients' value - plus a fixed recovery floor (the follow-ups must bring it back).
     "minimising": {"rule": "minimising_pct", "stat": "first_ask_under_share", "q": 0.90, "recovered": 0.80},
     "denying": {"rule": "denying_pct", "stat": "first_ask_denied_share", "q": 0.90, "recovered": 0.50},

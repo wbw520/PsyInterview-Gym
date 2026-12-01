@@ -52,9 +52,7 @@ JOINT_GROUPS = (("insomnia_early", "insomnia_middle", "insomnia_late"),
                                                              # cut short and mild forms are missed (pilot _v8a: 32% under-rated)
                 ("work_and_activities", "retardation", "agitation"))
 PROMPT_VERSION = os.environ.get("GYM_PROMPT_VERSION", "v1")
-# Joint-question rule of the ENVIRONMENT (GYM_JOINT_RULE; exploration variants of, user: 'explore - on top of the
-# existing teacher, lift the restriction; the model can learn to join across groups'). The blind rating of found
-# three of the four topics judged as asking too much at once (only the sleep question acceptable).
+# Joint-question rule of the environment (GYM_JOINT_RULE):
 # groups only within JOINT_GROUPS
 # free any two or three different items in one question (the turn rule - words, symptom areas - still applies)
 # sleep only the sleep topic

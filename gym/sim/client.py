@@ -22,8 +22,7 @@ SERVICES = Path(os.environ.get("IG_SERVICES", IG_ROOT + "/research/jobs/services
 MODELS = json.load(open(Path(__file__).resolve().parents[2] / "serve" / "models.json"))
 
 
-# Instances of one model that serve together (user: 'why does each serve its own families and not both
-# together?'): a call to the first name goes to one of the READY instances, drawn at random per call, so the load evens out
+# Instances of one model that serve together: a call to the first name goes to one of the READY instances, drawn at random per call, so the load evens out
 # and the build goes on when one of them is down. Same weights, image and options (serve/models.json); files and logs keep
 # the first name.
 POOLS = {"kimi-k26-ep8": ("kimi-k26-ep8", "kimi2-k26-ep8", "kimi3-k26-ep8")}

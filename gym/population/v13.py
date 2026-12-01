@@ -279,8 +279,7 @@ def render(demographics: dict, narrative: dict, vector: dict, type_name: str, af
         sp = sp.replace(f"- {MID}\n", "")       # the default 'one or two sentences' line, now part of the limit
   # the current build: IG_REPLY_CAP=none
   # keeps the earlier sentence rule ('at most 2 sentences unless your background says you talk at length' + 'one or two
-  # sentences, the way most people do with a doctor'); everything else of current stays. Real E-DAIC answers: median 7-8 words,
-    # 9-14% of 40 words or more - the cap removed that tail.
+  # sentences, the way most people do with a doctor'); everything else of current stays.
     sp = no_marks(sp)
     if type_name in ("talkative", "off_topic"):
         anchor = "- Stay consistent: never contradict what you said earlier"

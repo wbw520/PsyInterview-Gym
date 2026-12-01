@@ -1,6 +1,6 @@
 {
   "scale": "hamd17",
-  "source": "Hamilton (1960) HAMD-17 with the standard structured-interview anchors; wording paraphrased for the probe interview. The Chinese anchors used by PDCH raters are in data/pdch/HAMD17_original.json (not shipped). A fourth, more persistent question per item (ask 3) was added on 2026-09-25 so that a denying patient's admission after 'two or more follow-ups' falls inside the probe.",
+  "source": "Hamilton (1960) HAMD-17 with the standard structured-interview anchors; wording paraphrased for the probe interview. A fourth, more persistent question per item (ask 3) is included so that a denying patient's admission after 'two or more follow-ups' falls inside the probe.",
   "timeframe": "the past week (past 7 days)",
   "items": [
     {
