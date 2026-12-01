@@ -99,15 +99,30 @@ The `gpt61` entry uses the OpenAI API with the key in `OPENAI_API_KEY`. The laun
 
 Every script prints its options with `--help`.
 
-| Step | Scripts |
-|---|---|
-| 1. Build and screen patients | `scripts/build_population.py`, `scripts/check_population.py`, `scripts/read_population.py`, `scripts/audit_roleplay.py` |
-| 2. Teacher interviews and SFT data | `scripts/run_teacher.py`, `scripts/build_sft_data.py` |
-| 3. Supervised fine-tuning | `train/sft_e005.sh`, `train/merge_ckpt.sh` |
-| 4. Online GRPO | `scripts/build_grpo_data.py`, `train/grpo_e006.sh`, `scripts/select_grpo_ckpt.py` |
-| 5. Evaluate a policy | `scripts/run_policy.py` |
-| 6. Reference strategies | `scripts/run_baselines.py`, `scripts/run_sighd_v3.py` |
-| 7. Common-rater and rating-transfer analyses | `scripts/rerate_baselines.py`, `scripts/replay_rate.py` |
+```text
+1. Build and screen patients
+   ├── scripts/build_population.py     Vectors, personas, narratives, patient prompts, probe interviews
+   ├── scripts/read_population.py      Reader ratings of the probe transcripts
+   ├── scripts/audit_roleplay.py       Role-play audit
+   └── scripts/check_population.py     Summary of the checks by presentation type
+2. Teacher interviews and SFT data
+   ├── scripts/run_teacher.py          Teacher interviews
+   └── scripts/build_sft_data.py       Demonstrations in the policy turn format
+3. Supervised fine-tuning
+   ├── train/sft_e005.sh               SFT launcher
+   └── train/merge_ckpt.sh             Merge the LoRA adapter into the base model
+4. Online GRPO
+   ├── scripts/build_grpo_data.py      Patient episodes for online training
+   ├── train/grpo_e006.sh              GRPO launcher
+   └── scripts/select_grpo_ckpt.py     Checkpoint selection on validation patients
+5. Evaluation
+   ├── scripts/run_policy.py           Interview and rate with a trained policy
+   ├── scripts/run_baselines.py        Single-question controls and reference strategies
+   └── scripts/run_sighd_v3.py         SIGH-D structured interview
+6. Rating analyses
+   ├── scripts/rerate_baselines.py     Re-rate stored transcripts with one common rater
+   └── scripts/replay_rate.py          Let a policy rate other interviewers' transcripts
+```
 
 For example, to evaluate a served policy on one test pool with the 35-question budget of the paper:
 
