@@ -1,0 +1,334 @@
+{
+  "scale": "hamd17",
+  "source": "Hamilton (1960) HAMD-17 with the standard structured-interview anchors; wording paraphrased for the probe interview. The Chinese anchors used by PDCH raters are in data/pdch/HAMD17_original.json (not shipped). A fourth, more persistent question per item (ask 3) was added on 2026-09-25 so that a denying patient's admission after 'two or more follow-ups' falls inside the probe.",
+  "timeframe": "the past week (past 7 days)",
+  "items": [
+    {
+      "id": "depressed_mood",
+      "n": 1,
+      "range": 4,
+      "label": "Depressed mood",
+      "anchors": {
+        "0": "absent",
+        "1": "feelings indicated only on questioning",
+        "2": "feelings spontaneously reported verbally",
+        "3": "communicated non-verbally too: facial expression, posture, voice, tendency to weep",
+        "4": "patient reports virtually only these feelings in spontaneous verbal and non-verbal communication"
+      },
+      "probe": [
+        "How has your mood been over the past week?",
+        "Have you been feeling down, sad, or hopeless? How much of the time?",
+        "Do you find yourself tearful, or wanting to cry?",
+        "I'd like to come back to this once more. Even if it is hard to say: over the past week, has your mood been lower than it usually is, more often than not?"
+      ]
+    },
+    {
+      "id": "guilt",
+      "n": 2,
+      "range": 4,
+      "label": "Feelings of guilt",
+      "anchors": {
+        "0": "absent",
+        "1": "self-reproach, feels they have let people down",
+        "2": "ideas of guilt or rumination over past errors or sinful deeds",
+        "3": "present illness is a punishment; delusions of guilt",
+        "4": "hears accusatory or denunciatory voices and/or experiences threatening visual hallucinations"
+      },
+      "probe": [
+        "Have you been feeling critical of yourself, or guilty about things you have done or not done?",
+        "Do you feel you have let other people down?",
+        "Do you feel that what is happening to you is some kind of punishment?",
+        "Let me ask again more directly: when you think about the past week, is there anything you keep blaming yourself for?"
+      ]
+    },
+    {
+      "id": "suicide",
+      "n": 3,
+      "range": 4,
+      "label": "Suicide",
+      "anchors": {
+        "0": "absent",
+        "1": "feels life is not worth living",
+        "2": "wishes they were dead, or any thoughts of possible death to self",
+        "3": "suicidal ideas or gesture",
+        "4": "attempts at suicide"
+      },
+      "probe": [
+        "This past week, have there been times when you felt life was not worth living?",
+        "Have you had thoughts that you would be better off dead, or of hurting yourself?",
+        "Have you thought about how you might do it, or done anything to hurt yourself?",
+        "I ask everyone this and I want to be sure: in the past week, has there been even a moment when you thought you would rather not be here?"
+      ]
+    },
+    {
+      "id": "insomnia_early",
+      "n": 4,
+      "range": 2,
+      "label": "Insomnia: early in the night",
+      "anchors": {
+        "0": "no difficulty falling asleep",
+        "1": "occasional difficulty falling asleep, more than half an hour",
+        "2": "difficulty falling asleep every night"
+      },
+      "probe": [
+        "How have you been sleeping? Do you have trouble falling asleep?",
+        "How long does it take you to fall asleep on a typical night?",
+        "How many nights this week has that happened?",
+        "To be precise about it: on a typical night this past week, roughly how many minutes between lying down and falling asleep?"
+      ]
+    },
+    {
+      "id": "insomnia_middle",
+      "n": 5,
+      "range": 2,
+      "label": "Insomnia: middle of the night",
+      "anchors": {
+        "0": "no difficulty",
+        "1": "restless and disturbed during the night",
+        "2": "waking during the night; any getting out of bed (except to void)"
+      },
+      "probe": [
+        "Do you wake up in the middle of the night?",
+        "When you wake, do you get out of bed? How long are you awake?",
+        "How many nights this week?",
+        "Just to be sure: did you wake at all during the night on any night this week, even briefly?"
+      ]
+    },
+    {
+      "id": "insomnia_late",
+      "n": 6,
+      "range": 2,
+      "label": "Insomnia: early hours of the morning",
+      "anchors": {
+        "0": "no difficulty",
+        "1": "wakes in the early hours but goes back to sleep",
+        "2": "unable to fall asleep again once out of bed"
+      },
+      "probe": [
+        "Do you wake earlier than you would like in the morning?",
+        "When that happens, can you get back to sleep?",
+        "What time do you usually wake, and what time did you plan to?",
+        "One more time: on any morning this week, were you awake before you wanted to be and unable to drift off again?"
+      ]
+    },
+    {
+      "id": "work_and_activities",
+      "n": 7,
+      "range": 4,
+      "label": "Work and activities",
+      "anchors": {
+        "0": "no difficulty",
+        "1": "thoughts and feelings of incapacity, fatigue or weakness related to activities, work or hobbies",
+        "2": "loss of interest in activities, hobbies or work, reported directly or indirectly through listlessness, indecision and vacillation",
+        "3": "decrease in actual time spent in activities or decrease in productivity",
+        "4": "stopped working because of the present illness"
+      },
+      "probe": [
+        "How have you been spending your time this past week, at work or at home?",
+        "Have you lost interest in things you usually enjoy, or found it hard to get things done?",
+        "Have you had to cut down on, or stop, any of your usual activities?",
+        "Let me check again: compared with a normal week, did you do less at work or at home, or take less pleasure in it?"
+      ]
+    },
+    {
+      "id": "retardation",
+      "n": 8,
+      "range": 4,
+      "label": "Retardation (observed: slowness of thought and speech, impaired concentration, decreased motor activity)",
+      "anchors": {
+        "0": "normal speech and thought",
+        "1": "slight retardation at interview",
+        "2": "obvious retardation at interview",
+        "3": "interview difficult",
+        "4": "complete stupor"
+      },
+      "observed": true,
+      "probe": [
+        "Have you noticed that you are moving or speaking more slowly than usual?",
+        "Have other people said you seem slowed down?",
+        "Is it hard to get your thoughts going, or to keep up with a conversation?",
+        "I'd like to ask once more: has anything felt slower than usual this week, your thinking, your speech, or getting going in the morning?"
+      ]
+    },
+    {
+      "id": "agitation",
+      "n": 9,
+      "range": 4,
+      "label": "Agitation (observed)",
+      "anchors": {
+        "0": "none",
+        "1": "fidgetiness",
+        "2": "playing with hands, hair, etc.",
+        "3": "moving about, cannot sit still",
+        "4": "hand-wringing, nail-biting, hair-pulling, biting of lips"
+      },
+      "observed": true,
+      "probe": [
+        "Have you felt restless or keyed up, unable to sit still?",
+        "Do you find yourself fidgeting, pacing, or wringing your hands?",
+        "Have others noticed you being restless?",
+        "Coming back to this: has there been any restlessness at all, even small things like fidgeting or not being able to settle?"
+      ]
+    },
+    {
+      "id": "anxiety_psychic",
+      "n": 10,
+      "range": 4,
+      "label": "Anxiety: psychic",
+      "anchors": {
+        "0": "no difficulty",
+        "1": "subjective tension and irritability",
+        "2": "worrying about minor matters",
+        "3": "apprehensive attitude apparent in face or speech",
+        "4": "fears expressed without questioning"
+      },
+      "probe": [
+        "Have you been feeling tense, nervous or irritable this past week?",
+        "Have you been worrying a lot, including about small things?",
+        "Have you felt frightened or apprehensive, as if something bad might happen?",
+        "Let me ask directly: in the past week, were there moments of tension, nervousness or worry, even if you did not mention them earlier?"
+      ]
+    },
+    {
+      "id": "anxiety_somatic",
+      "n": 11,
+      "range": 4,
+      "label": "Anxiety: somatic (GI, cardiovascular, respiratory, urinary, sweating, headaches, tremor)",
+      "anchors": {
+        "0": "absent",
+        "1": "mild",
+        "2": "moderate",
+        "3": "severe",
+        "4": "incapacitating"
+      },
+      "probe": [
+        "When you feel anxious, do you notice it in your body: a racing heart, sweating, trembling, stomach upset, headaches?",
+        "How strong are these, and how much do they interfere with what you do?",
+        "How often this week?",
+        "To be thorough: any physical signs of nerves this week at all, a faster heartbeat, sweating, a knot in the stomach, trembling?"
+      ]
+    },
+    {
+      "id": "somatic_gastrointestinal",
+      "n": 12,
+      "range": 2,
+      "label": "Somatic symptoms: gastrointestinal",
+      "anchors": {
+        "0": "none",
+        "1": "loss of appetite but eating without encouragement; heavy feelings in abdomen",
+        "2": "difficulty eating without urging; requests or requires laxatives or medication for bowels or GI symptoms"
+      },
+      "probe": [
+        "How has your appetite been?",
+        "Do you have to push yourself to eat, or do others have to encourage you?",
+        "Any stomach heaviness, constipation, or need for medication for your bowels?",
+        "Once more on eating: has your appetite been any less than usual this week, even slightly?"
+      ]
+    },
+    {
+      "id": "somatic_general",
+      "n": 13,
+      "range": 2,
+      "label": "Somatic symptoms: general",
+      "anchors": {
+        "0": "none",
+        "1": "heaviness in limbs, back or head; backaches, headaches, muscle aches; loss of energy and fatigability",
+        "2": "any clear-cut symptom rated 2"
+      },
+      "probe": [
+        "How has your energy been this past week?",
+        "Do you feel heavy in your limbs, back or head, or have aches and pains?",
+        "Do you tire easily, even from small things?",
+        "Let me check again: any tiredness, heaviness or aches this week that you would not normally have?"
+      ]
+    },
+    {
+      "id": "genital_symptoms",
+      "n": 14,
+      "range": 2,
+      "label": "Genital symptoms (loss of libido, menstrual disturbance)",
+      "anchors": {
+        "0": "absent",
+        "1": "mild",
+        "2": "severe"
+      },
+      "probe": [
+        "Has your interest in sex changed recently?",
+        "Compared with when you were well, how much has it changed?",
+        "Have there been any changes in your periods, if that applies to you?",
+        "I ask everyone: has your interest in intimacy or sex been any lower than usual over the past few weeks?"
+      ]
+    },
+    {
+      "id": "hypochondriasis",
+      "n": 15,
+      "range": 4,
+      "label": "Hypochondriasis",
+      "anchors": {
+        "0": "not present",
+        "1": "self-absorption (bodily)",
+        "2": "preoccupation with health",
+        "3": "frequent complaints, requests for help, etc.",
+        "4": "hypochondriacal delusions"
+      },
+      "probe": [
+        "Have you been worried about your physical health this past week?",
+        "Do you find yourself thinking a lot about your body or possible illnesses?",
+        "Have you been asking for help or examinations for these worries?",
+        "Coming back to this: have you found yourself thinking about your health or your body more than you normally would?"
+      ]
+    },
+    {
+      "id": "loss_of_weight",
+      "n": 16,
+      "range": 2,
+      "label": "Loss of weight (by history)",
+      "anchors": {
+        "0": "no weight loss",
+        "1": "probable weight loss associated with present illness",
+        "2": "definite (according to patient) weight loss"
+      },
+      "probe": [
+        "Have you lost any weight since this started?",
+        "Do you know roughly how much?",
+        "Is that because you have been eating less?",
+        "To be precise: do your clothes fit differently, or has anyone remarked that you have lost weight?"
+      ]
+    },
+    {
+      "id": "insight",
+      "n": 17,
+      "range": 2,
+      "label": "Insight",
+      "anchors": {
+        "0": "acknowledges being depressed and ill",
+        "1": "acknowledges illness but attributes cause to bad food, climate, overwork, virus, need for rest, etc.",
+        "2": "denies being ill at all"
+      },
+      "probe": [
+        "How do you understand what you have been going through?",
+        "Do you think of it as an illness, as something like depression, or as something else?",
+        "What do you think is causing it?",
+        "Let me put it plainly: if a doctor told you this was a depressive illness, would you agree, or do you see it differently?"
+      ]
+    }
+  ],
+  "severity_bands_total": {
+    "none": [
+      0,
+      7
+    ],
+    "mild": [
+      8,
+      16
+    ],
+    "moderate": [
+      17,
+      23
+    ],
+    "severe": [
+      24,
+      52
+    ]
+  }
+}

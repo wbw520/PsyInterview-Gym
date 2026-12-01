@@ -1,0 +1,6 @@
+numpy
+pandas
+openpyxl
+# checkpoint merge and training (normally inside the verl container)
+safetensors
+torch

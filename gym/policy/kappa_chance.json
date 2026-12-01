@@ -1,0 +1,42 @@
+{
+ "source": "kept patients of pop_train_{qwen,gemma,deepseek,muse}",
+ "n": 4094,
+ "chance_sq_disagreement": {
+  "depressed_mood": 2.4883818444376864,
+  "guilt": 2.566810867906529,
+  "suicide": 2.0497187610450225,
+  "insomnia_early": 1.5121269607314491,
+  "insomnia_middle": 1.5776988689584812,
+  "insomnia_late": 1.3884004353958952,
+  "work_and_activities": 2.9549404337587637,
+  "retardation": 1.2135031928001836,
+  "agitation": 1.4664109833184473,
+  "anxiety_psychic": 2.4900996585133583,
+  "anxiety_somatic": 2.187522865804522,
+  "somatic_gastrointestinal": 1.0678040164583569,
+  "somatic_general": 1.4697629640907366,
+  "genital_symptoms": 1.5361291047772694,
+  "hypochondriasis": 2.0019456070091914,
+  "loss_of_weight": 0.9144509259562622,
+  "insight": 0.5494685348630534
+ },
+ "mean": {
+  "depressed_mood": 2.008304836345872,
+  "guilt": 1.3644357596482657,
+  "suicide": 0.7083536883243772,
+  "insomnia_early": 0.7166585246702492,
+  "insomnia_middle": 0.9545676599902296,
+  "insomnia_late": 0.7010258915486077,
+  "work_and_activities": 1.8881289692232535,
+  "retardation": 0.47093307278944796,
+  "agitation": 0.680752320468979,
+  "anxiety_psychic": 1.5080605764533463,
+  "anxiety_somatic": 1.6463116756228626,
+  "somatic_gastrointestinal": 0.6033219345383488,
+  "somatic_general": 1.0425012212994627,
+  "genital_symptoms": 0.7171470444553004,
+  "hypochondriasis": 0.7315583781143137,
+  "loss_of_weight": 0.33194919394235467,
+  "insight": 0.2335124572545188
+ }
+}

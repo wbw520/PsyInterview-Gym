@@ -1,0 +1,81 @@
+{
+ "_comment": "Served models. Replace the <...> placeholders with local paths; engine sglang/vllm entries are launched by serve/serve.sh, engine openai entries are called directly.",
+ "qwen38-27b": {
+  "role": "patient simulator, training/validation family",
+  "model": "<MODEL_DIR>/Qwen3.8-27B",
+  "img": "<IG_CONTAINERS>/lmsysorg/sglang:qwen38.sqsh",
+  "engine": "sglang",
+  "extra": "--mem-fraction-static 0.88",
+  "port": 30001
+ },
+ "gemma4-31b": {
+  "role": "patient simulator, training/validation family",
+  "model": "<MODEL_DIR>/gemma-4-31B-it",
+  "img": "<IG_CONTAINERS>/lmsysorg/sglang:v0.5.13.post1-cu130.sqsh",
+  "engine": "sglang",
+  "extra": "--mem-fraction-static 0.88",
+  "port": 30002
+ },
+ "deepseek-v4f": {
+  "role": "patient simulator, training/validation family",
+  "model": "<MODEL_DIR>/DeepSeek-V4-Flash",
+  "img": "<IG_CONTAINERS>/vllm/vllm-openai:deepseekv4-cu130.sqsh",
+  "engine": "vllm",
+  "extra": "--gpu-memory-utilization 0.90 --max-model-len 16384 --kv-cache-dtype fp8",
+  "port": 30004
+ },
+ "muse-glimmer": {
+  "role": "patient simulator, training/validation family",
+  "model": "<MODEL_DIR>/Muse-Glimmer-30B",
+  "img": "<IG_CONTAINERS>/vllm/vllm-openai:v0.28.0.sqsh",
+  "engine": "vllm",
+  "extra": "--gpu-memory-utilization 0.90 --max-model-len 16384 --reasoning-parser muse_glimmer",
+  "port": 30041
+ },
+ "glm53-flash": {
+  "role": "patient simulator, held-out test family",
+  "model": "<MODEL_DIR>/GLM-5.3-Flash",
+  "img": "<IG_CONTAINERS>/lmsysorg/sglang:glm-5.3-flash.sqsh",
+  "engine": "sglang",
+  "extra": "--mem-fraction-static 0.70",
+  "port": 30007
+ },
+ "gpt61": {
+  "role": "patient simulator, held-out test family (OpenAI API; key read from OPENAI_API_KEY)",
+  "engine": "openai",
+  "base_url": "https://api.openai.com/v1",
+  "model": "gpt-6.1-sol"
+ },
+ "kimi-k26-ep8": {
+  "role": "narrative generator, screening reader, role-play auditor, teacher, reference-strategy driver and common rater",
+  "model": "<MODEL_DIR>/Kimi-K2.6",
+  "img": "<IG_CONTAINERS>/lmsysorg/sglang:dev-x86-cu13-20280128.sqsh",
+  "engine": "sglang",
+  "extra": "--ep 8 --reasoning-parser kimi_k2 --tool-call-parser kimi_k2 --mem-fraction-static 0.85 --context-length 32768",
+  "port": 30026
+ },
+ "qwen35-9b": {
+  "role": "policy backbone (Qwen3.5-9B)",
+  "model": "<MODEL_DIR>/Qwen3.5-9B",
+  "img": "<IG_CONTAINERS>/vllm/vllm-openai:v0.28.0.sqsh",
+  "engine": "vllm",
+  "extra": "--gpu-memory-utilization 0.90 --max-model-len 16384",
+  "port": 30081
+ },
+ "policy-sft30": {
+  "role": "PsyInterviewer 9B SFT (merged LoRA)",
+  "model": "<CHECKPOINT_DIR>/psyinterviewer-9b-sft",
+  "img": "<IG_CONTAINERS>/vllm/vllm-openai:v0.28.0.sqsh",
+  "engine": "vllm",
+  "extra": "--gpu-memory-utilization 0.90 --max-model-len 16384",
+  "port": 33001
+ },
+ "policy-grpo-i": {
+  "role": "PsyInterviewer 9B GRPO (merged LoRA)",
+  "model": "<CHECKPOINT_DIR>/psyinterviewer-9b-grpo",
+  "img": "<IG_CONTAINERS>/vllm/vllm-openai:v0.28.0.sqsh",
+  "engine": "vllm",
+  "extra": "--gpu-memory-utilization 0.90 --max-model-len 16384",
+  "port": 33201
+ }
+}
