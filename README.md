@@ -60,18 +60,21 @@ All patients are synthetic. No record is derived from a real patient's interview
 
 ## Repository layout
 
-| Path | What it holds |
-|---|---|
-| `gym/population/` | symptom vectors, personas, narratives, presentation types and the patient prompt |
-| `gym/sim/` | client for the simulator and judge models |
-| `gym/check/` | screening: role-play audit and rule-based checks |
-| `gym/interviewer/` | reference interviewers (scripted controls, SIGH-D, tree-based, prompted) and the teacher |
-| `gym/policy/` | policy turn format, multi-turn agent loop and reward |
-| `gym/score/` | agreement metrics and bootstrap intervals |
-| `gym/stress.py` | concealment, refusal and fatigue stress tests |
-| `scripts/` | population build and screening, teacher interviews, SFT and GRPO data, evaluation, re-rating |
-| `train/` | SFT and GRPO launchers (verl) and checkpoint merge |
-| `serve/` | model list and launchers for SGLang and vLLM servers |
+```text
+PsyInterview-Gym/
+├── gym/                  The environment
+│   ├── population/       Symptom vectors, personas, narratives, presentation types, patient prompt
+│   ├── sim/              Client for the simulator and judge models
+│   ├── check/            Screening: role-play audit and rule-based checks
+│   ├── interviewer/      Teacher and reference interviewers (scripted, SIGH-D, tree-based, prompted)
+│   ├── policy/           Policy turn format, multi-turn agent loop, reward
+│   ├── score/            Agreement metrics and bootstrap intervals
+│   └── stress.py         Concealment, refusal and fatigue stress tests
+├── scripts/              Build and screen patients, teacher interviews, SFT/GRPO data, evaluation
+├── train/                SFT and GRPO launchers (verl), checkpoint merge
+├── serve/                Model list and launchers for SGLang / vLLM servers
+└── assets/               Figures used in this README
+```
 
 ## Setup
 
