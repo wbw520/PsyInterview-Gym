@@ -150,10 +150,12 @@ supervision.
 ## Citation
 
 ```bibtex
-@article{psyinterviewgym2026,
-  title  = {Learning Depression Interviewing through Virtual Patient Interaction},
-  year   = {2026},
-  note   = {Preprint}
+@article{zhang2026psyinterviewgym,
+  title   = {Learning Depression Interviewing through Virtual Patient Interaction},
+  author  = {Zhang, En and Hu, Min and Zang, Zongjun and Chen, Zeliang and Sun, Jian and
+             Chen, Junhao and Yang, Zhiqian and Nakashima, Yuta and Wang, Bowen},
+  journal = {arXiv preprint},
+  year    = {2026}
 }
 ```
 
