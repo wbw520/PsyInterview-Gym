@@ -58,6 +58,8 @@ print(p["presentation_type"], p["hamd17_total"], p["hamd17_target"])
 
 All patients are synthetic. No record is derived from a real patient's interview.
 
+The numbers behind every figure and table of the paper are in [`source_data/Source_Data.xlsx`](source_data/Source_Data.xlsx), one sheet per display item.
+
 ## Repository layout
 
 ```text
@@ -73,6 +75,7 @@ PsyInterview-Gym/
 ├── scripts/              Build and screen patients, teacher interviews, SFT/GRPO data, evaluation
 ├── train/                SFT and GRPO launchers (verl), checkpoint merge
 ├── serve/                Model list and launchers for SGLang / vLLM servers
+├── source_data/          Numbers behind the figures and tables of the paper
 └── assets/               Figures used in this README
 ```
 
