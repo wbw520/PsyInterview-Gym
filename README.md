@@ -95,6 +95,9 @@ placeholders, or give a model a `base_url` field (for example `http://host:port/
 The `gpt61` entry uses the OpenAI API with the key in `OPENAI_API_KEY`. The launchers also read `IG_STORE`,
 `IG_MODELS`, `IG_CONTAINERS`, `IG_MOUNTS` and `IG_SLURM_JOB`.
 
+The SIGH-D interview guide (Williams, 1988) is copyrighted and is not included. To run the structured interview or
+the screening probe, provide your own copy as JSON and point `IG_SIGHD`, `IG_SIGHD_V3` and `IG_ANCHORS_SIGHD` at it.
+
 ## Pipeline
 
 Every script prints its options with `--help`.
