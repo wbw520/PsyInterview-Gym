@@ -122,9 +122,6 @@ Every script prints its options with `--help`.
    ├── scripts/run_policy.py           Interview and rate with a trained policy
    ├── scripts/run_baselines.py        Single-question controls and reference strategies
    └── scripts/run_sighd_v3.py         SIGH-D structured interview
-6. Rating analyses
-   ├── scripts/rerate_baselines.py     Re-rate stored transcripts with one common rater
-   └── scripts/replay_rate.py          Let a policy rate other interviewers' transcripts
 ```
 
 For example, to evaluate a served policy on one test pool with the 35-question budget of the paper:
