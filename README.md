@@ -126,17 +126,6 @@ bash train/run_in_container.sh train/grpo_e006.sh
 Patients are built with `IG_TYPE_SHARES=v14 IG_REPLY_CAP=none`, which selects the presentation-type shares and the
 reply rule used in the paper. Some script and directory names carry internal experiment numbers.
 
-## Materials not included
-
-- **SIGH-D wording.** The structured-interview reference, the screening probe and the SIGH-D clone ablation use the
-  Structured Interview Guide for the HAMD (Williams, 1988). Its text is copyrighted and is not distributed. Provide your
-  own copy as JSON and point `IG_SIGHD`, `IG_SIGHD_V3` and `IG_ANCHORS_SIGHD` at it. `scripts/make_sighd_v3.py`
-  converts version 2 of the file into version 3.
-- **Clinical rating data.** The item model (`gym/population/item_models*.json`) contains fitted HAMD-17 item statistics
-  only. The `scripts/fit_item_model_*.py` scripts refit them from PDCH, the Brazilian inpatient ratings and the
-  published STAR\*D frequencies, which must be obtained from their providers.
-- **E-DAIC.** The reply-length references (`scripts/edaic_transcripts.py`) need your own licensed copy of E-DAIC.
-
 ## Intended use
 
 PsyInterview-Gym is a research environment. Its patients are simulated and behave more simply than real patients, and
