@@ -25,16 +25,6 @@ The repository also contains the training code for **PsyInterviewer**, a small o
 questions, decides when to stop and rates the 17 items. It is first fine-tuned on teacher interviews and then trained
 online with multi-turn GRPO against a rule-based reward.
 
-## Highlights
-
-- **6,990 screened patients** from six simulator families (four for training and validation, two held out for testing)
-  and nine presentation types such as denying, minimising, evasive and talkative.
-- **Known targets.** Symptom vectors are sampled from clinical HAMD-17 item statistics, so agreement is measured against
-  what the patient actually has and not against a second model's opinion.
-- **A learned interviewer.** PsyInterviewer learns where to follow up, which items to ask about together and when to stop.
-- **Checked by psychiatrists.** Seven blinded psychiatrists assessed patient realism, the automatic reader and the
-  interviews.
-
 ## Results on unseen simulator families
 
 Item-mean quadratic-weighted kappa against the planted vectors (higher is better) and mean number of questions.
