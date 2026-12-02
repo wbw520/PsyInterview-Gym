@@ -5,6 +5,7 @@
 </p>
 
 <p align="center">
+  <a href="https://arxiv.org/abs/2612.01102"><img alt="arXiv:2612.01102" src="https://img.shields.io/badge/arXiv-2612.01102-b31b1b"></a>
   <a href="https://huggingface.co/datasets/wbw520wbw520/PsyInterview-Gym-Patients"><img alt="Patients dataset" src="https://img.shields.io/badge/%F0%9F%A4%97%20dataset-Patients-yellow"></a>
   <a href="https://huggingface.co/datasets/wbw520wbw520/PsyInterview-Gym-SFT"><img alt="SFT dataset" src="https://img.shields.io/badge/%F0%9F%A4%97%20dataset-SFT-yellow"></a>
   <a href="LICENSE"><img alt="Code license: MIT" src="https://img.shields.io/badge/code-MIT-blue"></a>
@@ -157,7 +158,7 @@ supervision.
   title   = {Learning Depression Interviewing through Virtual Patient Interaction},
   author  = {Zhang, En and Hu, Min and Zang, Zongjun and Chen, Zeliang and Sun, Jian and
              Chen, Junhao and Yang, Zhiqian and Nakashima, Yuta and Wang, Bowen},
-  journal = {arXiv preprint},
+  journal = {arXiv preprint arXiv:2612.01102},
   year    = {2026}
 }
 ```
